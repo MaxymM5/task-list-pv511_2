@@ -502,3 +502,15 @@ body {
   background-color: #fee2e2;
   transform: scale(1.1);
 }
+
+.counter__card {
+  cursor: pointer;
+  user-select: none;
+}
+
+.counter__card--selected {
+  border-color: #6366f1 !important;
+  background-color: #ffffff !important;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.25), 0 4px 12px rgba(15, 23, 42, 0.08) !important;
+  transform: translateY(-2px);
+}
